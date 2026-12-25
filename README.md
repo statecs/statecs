@@ -29,8 +29,14 @@ Bookkeeping on autopilot for small businesses in Sweden. Snap it. Verifa books i
 ## Find me
 
 <p align="left">
-  <a href="https://cstate.se" title="Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./icons/portfolio.svg" /><img src="./icons/portfolio.svg" alt="Portfolio" width="32" height="32" /></picture></a>
-  <a href="https://statecreative.se" title="State Creative"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/studio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./icons/studio.svg" /><img src="./icons/studio.svg" alt="State Creative" width="32" height="32" /></picture></a>
   <a href="https://www.linkedin.com/in/state"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" alt="LinkedIn" width="32" height="32" /></picture></a>
   <a href="https://www.x.com/statecs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" alt="X" width="32" height="32" /></picture></a>
+</p>
+
+<p align="left">
+  <a href="https://cstate.se"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./icons/portfolio.svg" /><img src="./icons/portfolio.svg" alt="" width="20" height="20" align="absmiddle" /></picture> Portfolio</a>
+</p>
+
+<p align="left">
+  <a href="https://statecreative.se"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/studio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./icons/studio.svg" /><img src="./icons/studio.svg" alt="" width="20" height="20" align="absmiddle" /></picture> State Creative</a>
 </p>
