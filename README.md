@@ -1,12 +1,7 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Christopher State
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Christopher
 =========================================================================================================================================
 
-Design Technologist
--------------------
-
-🔥 With a burning passion for creating solutions that make a difference, I am enthusiastic and highly motivated, deeply interested in user experience and accessibility. I'm a creative problem solver, always seeking new ideas and innovative solutions.
-
-Accessibility, UX, Figma, JavaScript
+With a burning 🔥  passion for creating solutions that make a difference
 
 ### Socials
 
